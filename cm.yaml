@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: node-test-secret
+data:
+  .env: "UE9SVD0iMzAwMCIKREFUQUJBU0VfVVJMPSJwb3N0Z3JlczovL3Bvc3RncmVzOmFxaWIyMTEwIg=="
+    
