@@ -14,7 +14,7 @@ spec:
     spec:
       container:
         name: node-test-container
-        image: aqib2110/node-test-image:latest
+        image: aqib2110/node-test-image:d4c498cd51423e116c26df8f41e672eb70223896
         ports:
         - containerPort: 3000
         volumeMounts:
